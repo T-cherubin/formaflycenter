@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { ACADEMY_NAME } from '../constants';
 
@@ -18,12 +17,27 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate }) => {
     <header className="bg-black/80 backdrop-blur-md border-b border-white/5 sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
+          {/* Logo avec image */}
           <div 
             className="flex items-center cursor-pointer group" 
             onClick={() => handleNav('landing')}
           >
-            <div className="w-10 h-10 bg-indigo-600 rounded-xl flex items-center justify-center mr-3 shadow-indigo-900/20 shadow-lg group-hover:scale-110 transition-transform">
-              <span className="text-white font-bold text-xl uppercase">{ACADEMY_NAME.charAt(0)}</span>
+            {/* Logo Image */}
+            <div className="w-12 h-12 rounded-xl flex items-center justify-center mr-3 shadow-lg shadow-indigo-900/20 group-hover:scale-110 transition-transform overflow-hidden">
+              <img 
+                src="../src/assets/logo.png" 
+                alt={`${ACADEMY_NAME} Logo`}
+                className="w-full h-full object-cover"
+                onError={(e) => {
+                  // Fallback si l'image ne charge pas
+                  e.currentTarget.style.display = 'none';
+                  e.currentTarget.parentElement!.innerHTML = `
+                    <div class="w-full h-full bg-indigo-600 flex items-center justify-center">
+                      <span class="text-white font-bold text-xl uppercase">${ACADEMY_NAME.charAt(0)}</span>
+                    </div>
+                  `;
+                }}
+              />
             </div>
             <span className="text-xl font-bold text-white tracking-tight uppercase">
               {ACADEMY_NAME}

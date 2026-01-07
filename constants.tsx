@@ -7,7 +7,7 @@ export const PAYMENT_NUMBERS = {
   'Airtel Money': '+243 980 611 289',
   'Orange Money': '+243 844 503 977',
   'Mobile Money': '+243 818 589 222',
-  'M-Pesa': '+243 820 000 000'
+  'M-Pesa': '+243 818 589 222'
 };
 
 export const TRAINING_PRICES = {
@@ -17,8 +17,8 @@ export const TRAINING_PRICES = {
 
 export const CONTACT_EMAIL = "tshienda.cherubin23@gmail.com";
 
-export const SUPABASE_URL = "https://aowlrexcpxlzymkkesbo.supabase.co";
-export const SUPABASE_ANON_KEY = "sb_publishable_43VCSlO5vHbcjXJqMoFGHg_3bL7BhtX";
+export const SUPABASE_URL = "https://wcequizmlfiwvbcbmymm.supabase.co";
+export const SUPABASE_ANON_KEY = "sb_publishable_Xichl3ibugGUqfYwMOyLEA_X_FQSCRU";
 
 // EmailJS Configuration
 export const EMAILJS_SERVICE_ID = 'service_feo1dc8';
