@@ -15,15 +15,15 @@ export const TRAINING_PRICES = {
   'Groupe': 50
 };
 
-export const CONTACT_EMAIL = "tshienda.cherubin23@gmail.com";
+export const CONTACT_EMAIL = "formaflycenter@gmail.com";
 
 export const SUPABASE_URL = "https://wcequizmlfiwvbcbmymm.supabase.co";
 export const SUPABASE_ANON_KEY = "sb_publishable_Xichl3ibugGUqfYwMOyLEA_X_FQSCRU";
 
 // EmailJS Configuration
-export const EMAILJS_SERVICE_ID = 'service_feo1dc8';
-export const EMAILJS_TEMPLATE_ID = 'template_vr1aj8w';
-export const EMAILJS_PUBLIC_KEY = 'T0cy4Rs4X7k816pze';
+export const EMAILJS_SERVICE_ID = 'service_u15d0jd';
+export const EMAILJS_TEMPLATE_ID = 'template_jl2oad6';
+export const EMAILJS_PUBLIC_KEY = 'MqLxnkdhIZj8hZ_qq';
 
 export const DAYS_OF_WEEK = [
   'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche'
